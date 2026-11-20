@@ -1,0 +1,5 @@
+casa
+gato
+bola
+computador
+programacao
